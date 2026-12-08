@@ -78,35 +78,35 @@
       }
     </style>
   
-  <line x1="-38.53694421704479" y1="152.08255523206302" x2="741.3543363218347" y2="171.23643971584005" stroke="#00f5ff" stroke-width="2.6542109439374313" opacity="0.6" stroke-linecap="round" filter="url(#glow)" class="pulse" />
-<line x1="94.56089885392853" y1="152.03027028566004" x2="820.4970147240255" y2="173.85655106390195" stroke="#00f5ff" stroke-width="2.0257979237460813" opacity="0.6" stroke-linecap="round" filter="url(#glow)" class="pulse" />
-<line x1="14.737403401474538" y1="107.0559171482816" x2="840.1195166950538" y2="121.15107006335764" stroke="#00ff9f" stroke-width="3.033487266072658" opacity="0.6" stroke-linecap="round" filter="url(#glow)" class="pulse" />
-<line x1="-24.732091626749288" y1="36.635449942627716" x2="730.5794080212" y2="43.843867794783264" stroke="#ff00ff" stroke-width="4.341534440699294" opacity="0.6" stroke-linecap="round" filter="url(#glow)" class="pulse" />
-<line x1="43.50000598404948" y1="48.3769010451455" x2="799.9153831092235" y2="66.76857325443966" stroke="#ff006e" stroke-width="2.7651642994396717" opacity="0.6" stroke-linecap="round" filter="url(#glow)" class="pulse" />
-<circle cx="474.32418739555374" cy="59.0523492098077" r="54.082300375001324" fill="none" stroke="#00f5ff" stroke-width="2" opacity="0.5" filter="url(#glow)" class="float" />
-<circle cx="132.0534380570304" cy="133.35812210579448" r="22.369183273662312" fill="none" stroke="#00f5ff" stroke-width="2" opacity="0.5" filter="url(#glow)" class="float" />
-<circle cx="232.50587590643482" cy="133.97490743494592" r="23.744423713037925" fill="none" stroke="#ff00ff" stroke-width="2" opacity="0.5" filter="url(#glow)" class="float" />
-<circle cx="599.068567167383" cy="126.02704677573817" r="34.443255198989576" fill="none" stroke="#ff006e" stroke-width="2" opacity="0.5" filter="url(#glow)" class="float" />
-<circle cx="588.3828054500505" cy="194.15667711263302" r="3.1355926808112202" fill="#ff00ff" opacity="0.8" filter="url(#glow)" class="shimmer" style="animation-delay: 1.1475787046121098s" />
-<circle cx="320.9145973863654" cy="103.68043220748442" r="3.957652253654138" fill="#ff00ff" opacity="0.8" filter="url(#glow)" class="shimmer" style="animation-delay: 2.6185625933352155s" />
-<circle cx="10.003880970602275" cy="28.265403996448633" r="2.448149810392941" fill="#ff006e" opacity="0.8" filter="url(#glow)" class="shimmer" style="animation-delay: 1.3292899390581399s" />
-<circle cx="407.1011466210729" cy="124.67197000498031" r="3.666836577978155" fill="#ff006e" opacity="0.8" filter="url(#glow)" class="shimmer" style="animation-delay: 1.5360962399812303s" />
-<circle cx="776.6078457641034" cy="54.469066689284375" r="2.7717378726866926" fill="#00ff9f" opacity="0.8" filter="url(#glow)" class="shimmer" style="animation-delay: 0.03308357963591191s" />
-<circle cx="247.7721917355895" cy="30.492649470474078" r="2.202211162323712" fill="#ff006e" opacity="0.8" filter="url(#glow)" class="shimmer" style="animation-delay: 0.5389818159467894s" />
-<circle cx="344.4251465541896" cy="35.56936814495258" r="3.423211891392927" fill="#ff00ff" opacity="0.8" filter="url(#glow)" class="shimmer" style="animation-delay: 1.047602142534513s" />
-<circle cx="58.229564114231636" cy="81.04348596950217" r="1.7997232169754407" fill="#ff00ff" opacity="0.8" filter="url(#glow)" class="shimmer" style="animation-delay: 1.5635349812285249s" />
-<circle cx="139.34743693027923" cy="197.0943292352509" r="2.015029618006973" fill="#7d00ff" opacity="0.8" filter="url(#glow)" class="shimmer" style="animation-delay: 1.10829119944544s" />
-<circle cx="481.6866882424806" cy="31.865547268867857" r="1.2820130590982317" fill="#00ff9f" opacity="0.8" filter="url(#glow)" class="shimmer" style="animation-delay: 0.9735491259644138s" />
-<circle cx="158.5291397422063" cy="30.664188313332374" r="2.381337776984716" fill="#ff00ff" opacity="0.8" filter="url(#glow)" class="shimmer" style="animation-delay: 0.24346341471023147s" />
-<circle cx="361.0177080871084" cy="141.6465716489541" r="1.7216733629329404" fill="#ff006e" opacity="0.8" filter="url(#glow)" class="shimmer" style="animation-delay: 1.3020552390846316s" />
-<circle cx="673.97649244165" cy="137.93938236497874" r="1.9119561318479406" fill="#00ff9f" opacity="0.8" filter="url(#glow)" class="shimmer" style="animation-delay: 1.7923426297921294s" />
-<circle cx="585.3093904204787" cy="126.65866628569104" r="3.3326674229986466" fill="#ff00ff" opacity="0.8" filter="url(#glow)" class="shimmer" style="animation-delay: 2.0533468445185306s" />
-<circle cx="173.70492091825724" cy="59.87250395652674" r="3.4213712369026745" fill="#ff00ff" opacity="0.8" filter="url(#glow)" class="shimmer" style="animation-delay: 1.464460085834398s" />
-<circle cx="151.2465285250844" cy="114.17281317608285" r="2.819709380678915" fill="#ff00ff" opacity="0.8" filter="url(#glow)" class="shimmer" style="animation-delay: 2.7913724324182825s" />
-<circle cx="131.78822823712756" cy="138.11038923194144" r="3.331108462461037" fill="#00f5ff" opacity="0.8" filter="url(#glow)" class="shimmer" style="animation-delay: 1.9108318704187282s" />
-<circle cx="173.71748483568138" cy="168.24827825330306" r="3.7275544517468995" fill="#7d00ff" opacity="0.8" filter="url(#glow)" class="shimmer" style="animation-delay: 0.20232947145922808s" />
-<circle cx="676.2721082424914" cy="185.31966545785187" r="3.0659015845882287" fill="#00ff9f" opacity="0.8" filter="url(#glow)" class="shimmer" style="animation-delay: 2.0235099068045335s" />
-<circle cx="593.4857135704823" cy="63.90562658596943" r="3.3096062520380367" fill="#ff00ff" opacity="0.8" filter="url(#glow)" class="shimmer" style="animation-delay: 0.26126421139863076s" />
+  <line x1="-3.9218646732070894" y1="61.219855218906396" x2="728.0988534646373" y2="87.61304189059159" stroke="#7d00ff" stroke-width="3.9116682146622406" opacity="0.6" stroke-linecap="round" filter="url(#glow)" class="pulse" />
+<line x1="36.05048366866296" y1="95.50878435539701" x2="819.0258957483281" y2="100.91535455368731" stroke="#00ff9f" stroke-width="2.5083338431412847" opacity="0.6" stroke-linecap="round" filter="url(#glow)" class="pulse" />
+<line x1="38.4793031177646" y1="131.70351646673166" x2="708.4365543792089" y2="108.1430748077219" stroke="#7d00ff" stroke-width="3.9324533606609196" opacity="0.6" stroke-linecap="round" filter="url(#glow)" class="pulse" />
+<line x1="-9.155028863314442" y1="174.3377372954308" x2="816.5829073711941" y2="152.79239957802238" stroke="#00f5ff" stroke-width="2.612880008839821" opacity="0.6" stroke-linecap="round" filter="url(#glow)" class="pulse" />
+<line x1="-35.38346326652181" y1="131.53707987124082" x2="813.4276725570257" y2="105.02901227283724" stroke="#00ff9f" stroke-width="2.6217735732168297" opacity="0.6" stroke-linecap="round" filter="url(#glow)" class="pulse" />
+<circle cx="118.38707568063312" cy="145.4430274352046" r="55.25379280322514" fill="none" stroke="#00f5ff" stroke-width="2" opacity="0.5" filter="url(#glow)" class="float" />
+<circle cx="302.93085135004446" cy="91.81692515157056" r="41.71645487427487" fill="none" stroke="#ff006e" stroke-width="2" opacity="0.5" filter="url(#glow)" class="float" />
+<circle cx="506.39508124768054" cy="120.39497842760011" r="40.623762827889735" fill="none" stroke="#ff006e" stroke-width="2" opacity="0.5" filter="url(#glow)" class="float" />
+<circle cx="654.6856370506947" cy="38.24856615043479" r="57.09308651931305" fill="none" stroke="#00f5ff" stroke-width="2" opacity="0.5" filter="url(#glow)" class="float" />
+<circle cx="14.487041442121473" cy="34.479531881120096" r="3.7854257000442058" fill="#ff00ff" opacity="0.8" filter="url(#glow)" class="shimmer" style="animation-delay: 1.3575575607378705s" />
+<circle cx="260.5967210980566" cy="181.61184273589103" r="1.6097439142477237" fill="#7d00ff" opacity="0.8" filter="url(#glow)" class="shimmer" style="animation-delay: 2.7001431525468993s" />
+<circle cx="532.8616996364306" cy="67.48082885086619" r="2.4187836134242366" fill="#00f5ff" opacity="0.8" filter="url(#glow)" class="shimmer" style="animation-delay: 1.144323799185056s" />
+<circle cx="356.46965848469154" cy="170.1770970963313" r="1.5549439650998482" fill="#00ff9f" opacity="0.8" filter="url(#glow)" class="shimmer" style="animation-delay: 2.9838413179941243s" />
+<circle cx="457.17198319980594" cy="14.748561215125422" r="2.945501023927637" fill="#00f5ff" opacity="0.8" filter="url(#glow)" class="shimmer" style="animation-delay: 0.4327693681590532s" />
+<circle cx="539.9432028447162" cy="10.468781484799372" r="2.7760780613812717" fill="#7d00ff" opacity="0.8" filter="url(#glow)" class="shimmer" style="animation-delay: 1.6034519787064663s" />
+<circle cx="105.80835517731408" cy="103.50623554135683" r="1.0409961885507053" fill="#ff006e" opacity="0.8" filter="url(#glow)" class="shimmer" style="animation-delay: 0.06368211093417364s" />
+<circle cx="696.0661692080092" cy="88.94342575586505" r="2.6457645191112924" fill="#00ff9f" opacity="0.8" filter="url(#glow)" class="shimmer" style="animation-delay: 1.6362665129610912s" />
+<circle cx="193.28217240164136" cy="175.8833728120535" r="2.376619337359471" fill="#ff00ff" opacity="0.8" filter="url(#glow)" class="shimmer" style="animation-delay: 0.8172287782528853s" />
+<circle cx="683.7686442934388" cy="126.96378807950262" r="2.0126237321749416" fill="#ff006e" opacity="0.8" filter="url(#glow)" class="shimmer" style="animation-delay: 1.6172564973647516s" />
+<circle cx="227.0101491144585" cy="140.01272782409956" r="2.651937293903317" fill="#ff006e" opacity="0.8" filter="url(#glow)" class="shimmer" style="animation-delay: 1.0361491311687205s" />
+<circle cx="756.6436322031901" cy="184.72932039274696" r="1.1269243049934792" fill="#00f5ff" opacity="0.8" filter="url(#glow)" class="shimmer" style="animation-delay: 2.0814027646605373s" />
+<circle cx="191.26031468626633" cy="135.7247860239773" r="3.153172309321943" fill="#00f5ff" opacity="0.8" filter="url(#glow)" class="shimmer" style="animation-delay: 0.6677326595831723s" />
+<circle cx="166.46340679977598" cy="63.039239967039016" r="2.748025634606785" fill="#ff00ff" opacity="0.8" filter="url(#glow)" class="shimmer" style="animation-delay: 0.06638966945102176s" />
+<circle cx="744.6086421371857" cy="43.30300954239945" r="2.780155768754285" fill="#00ff9f" opacity="0.8" filter="url(#glow)" class="shimmer" style="animation-delay: 1.3573240085184384s" />
+<circle cx="761.9465258532734" cy="161.6827084646195" r="1.0283624818097337" fill="#ff006e" opacity="0.8" filter="url(#glow)" class="shimmer" style="animation-delay: 0.4544678329522931s" />
+<circle cx="430.0422316136569" cy="159.64468457776485" r="3.853854496295094" fill="#00f5ff" opacity="0.8" filter="url(#glow)" class="shimmer" style="animation-delay: 2.1668522610262904s" />
+<circle cx="342.2196909934149" cy="65.4106742573512" r="3.2365040195417993" fill="#00f5ff" opacity="0.8" filter="url(#glow)" class="shimmer" style="animation-delay: 0.23977729882583576s" />
+<circle cx="398.22999745257255" cy="87.34867617872068" r="2.107788910383899" fill="#ff006e" opacity="0.8" filter="url(#glow)" class="shimmer" style="animation-delay: 2.6911381581629747s" />
+<circle cx="58.65936203283173" cy="75.36255336277407" r="1.9091791796762274" fill="#ff00ff" opacity="0.8" filter="url(#glow)" class="shimmer" style="animation-delay: 2.6046677557963793s" />
 
   
     <text x="400" y="120" text-anchor="middle" class="name-text" fill="url(#textGrad)" filter="url(#textGlow)">
